@@ -31,6 +31,8 @@ Analysts who explore warehouse tables and publish dashboards.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For configuration, datasource discipline, and access control, see [docs/dashboards-and-datasources.md](docs/dashboards-and-datasources.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
